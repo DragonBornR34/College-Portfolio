@@ -1,7 +1,12 @@
-#die {
+#dice {
+  display: flex;
+  gap: 20px;
+}
+
+#die,
+#die2 {
   height: 500px;
   width: 500px;
-  background-color:indigo;
+  background-color: indigo;
   position: relative;
-  
 }
